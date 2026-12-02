@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+ollama
+chromadb
+pymupdf
+python-docx
+python-multipart
+pydantic-settings
+python-dotenv
+httpx
+pytest
